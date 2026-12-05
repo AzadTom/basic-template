@@ -1,3 +1,4 @@
+'use client';
 import { useHightLight } from "@/store/useHightlight";
 import React from "react";
 
